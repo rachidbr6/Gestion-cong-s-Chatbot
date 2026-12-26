@@ -1,0 +1,8 @@
+# Si le dépôt entier est publié par erreur, seul public/ est accessible.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?!public/) - [F]
+</IfModule>
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
