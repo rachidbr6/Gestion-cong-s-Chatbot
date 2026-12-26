@@ -1,0 +1,17 @@
+<?php
+
+declare(strict_types=1);
+
+// Copier ce fichier vers config/app.local.php (non versionné) et l'adapter.
+// Seules les clés présentes ici remplacent la configuration par défaut.
+
+return [
+    'app' => [
+        'demo' => false,
+    ],
+    'db' => [
+        'dsn' => 'mysql:host=127.0.0.1;port=3306;dbname=gestion_conges;charset=utf8mb4',
+        'user' => 'conges',
+        'password' => 'à-remplacer',
+    ],
+];

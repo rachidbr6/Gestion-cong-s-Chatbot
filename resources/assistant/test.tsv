@@ -1,0 +1,172 @@
+# Jeu d'évaluation (intention<TAB>phrase), rédigé séparément des phrases
+# d'entraînement : autres tournures, fautes de frappe, style SMS.
+# Ce ne sont pas de vraies questions d'agents : la mesure indique la
+# robustesse aux reformulations, pas la performance en production.
+salutation	bonjour, j'espère que vous allez bien
+salutation	salut l'assistant
+salutation	Bonjour, j'aurais besoin d'un renseignement
+salutation	bonsoir, tu peux m'aider
+salutation	hello there
+salutation	slm alikoum, une question
+salutation	Bonjour bonjour
+salutation	coucou, quelqu'un peut m'aider ?
+remerciement	merci bcp
+remerciement	ok parfait merci à vous
+remerciement	merci, tout est clair maintenant
+remerciement	super, merci pour la réponse
+remerciement	top
+remerciement	thanks a lot
+remerciement	d'accord, merci pour l'aide
+remerciement	génial merci beaucoup
+solde	il me reste combien de jours ?
+solde	je voudrais savoir combien de jours de congé j'ai encore
+solde	mon solde congé à jour svp
+solde	combien de jours je peux poser encore cette année
+solde	c'est quoi mon solde actuel
+solde	jours restants
+solde	j'ai droit à combien de jours encore
+solde	combien de congé me reste t il
+statut_demande	ma demande de congé a été acceptée ou pas ?
+statut_demande	des nouvelles de ma demande ?
+statut_demande	est ce que ma demande est validée par le chef
+statut_demande	ma demande de vacances, elle en est où ?
+statut_demande	mon congé de janvier est accepté ?
+statut_demande	pourquoi on a refusé ma demande ?
+statut_demande	le statut de ma demande d'hier
+statut_demande	toujours pas de réponse pour mes vacances
+circuit	c'est qui qui valide mes congés
+circuit	ma demande est validée par combien de personnes
+circuit	qui doit signer mon congé
+circuit	qui approuve les demandes ?
+circuit	par où passe une demande de congé
+circuit	est-ce que le RH valide aussi
+circuit	qui est mon responsable pour valider
+circuit	validation hiérarchique comment ça se passe
+procedure	comment je fais pour demander des vacances
+procedure	je veux poser des jours comment faire
+procedure	marche à suivre pour une demande de congé
+procedure	comment demander un congé sur l'appli
+procedure	je n'arrive pas à faire ma demande, comment on fait
+procedure	étapes pour poser un congé
+procedure	comment envoyer une demande de congé
+procedure	je voudrais faire une demande
+types	quels types de congé je peux prendre
+types	il existe quels congés
+types	la liste des types de congés svp
+types	quels sont les différents congés
+types	quels congés spéciaux existent
+types	quelles absences sont possibles
+types	types de congés disponibles
+types	y a t il d'autres types de congés
+annuel	combien de jours de congé par an pour un titulaire
+annuel	j'ai droit à combien de congés payés par an
+annuel	les congés annuels font combien de jours par an
+annuel	un stagiaire a combien de jours de vacances
+annuel	je suis nouveau, quand est-ce que j'ai droit au congé
+annuel	les jours de congé non pris sont-ils perdus
+annuel	congé annuel règles
+annuel	vacances d'été combien de jours on a droit
+maladie	je suis tombé malade
+maladie	j'ai la grippe je ne peux pas venir
+maladie	comment justifier un arrêt maladie
+maladie	certificat médical obligatoire ?
+maladie	arrêt de travail médecin
+maladie	je suis malade depuis hier
+maladie	congé de maladie est-il retiré du solde
+maladie	je dois me faire hospitaliser
+maternite	je suis enceinte, combien de temps de congé
+maternite	congé maternité durée
+maternite	quand partir en congé maternité
+maternite	grossesse combien de semaines de repos
+maternite	je vais accoucher en mars
+maternite	congé de maternité c'est 14 semaines ?
+maternite	congés pour une future maman
+maternite	maternité droits
+naissance	ma femme a eu un bébé, combien de jours
+naissance	a-t-on un congé de paternité ici ?
+naissance	je viens d'avoir un enfant
+naissance	naissance de mon enfant combien de jours de congé
+naissance	mon fils est né ce matin
+naissance	quel congé pour un nouveau papa
+naissance	jours de congé pour la naissance de mon bébé
+naissance	conge paternite c koi
+evenement_familial	je vais me marier, ai-je droit à des jours
+evenement_familial	décès de ma mère
+evenement_familial	mon grand-père est décédé, combien de jours
+evenement_familial	mariage de ma fille
+evenement_familial	congé pour enterrement
+evenement_familial	circoncision de mon garçon
+evenement_familial	ma femme doit être opérée
+evenement_familial	congé décès famille
+pelerinage	je vais faire le pèlerinage
+pelerinage	congé pour aller à la mecque
+pelerinage	hajj combien de jours
+pelerinage	pelerinage congé une seule fois ?
+pelerinage	je pars en omra
+pelerinage	droit au congé de pèlerinage
+pelerinage	hajj cette année, comment faire
+pelerinage	congé hadj
+recuperation	j'ai travaillé pendant la permanence, je récupère quand ?
+recuperation	mes jours de récup
+recuperation	j'étais d'astreinte samedi
+recuperation	récupération des permanences
+recuperation	combien de jours de récupération j'ai
+recuperation	repos compensateur après une garde
+recuperation	j'ai fait une astreinte
+recuperation	poser une récupération
+sans_solde	congé sans paie
+sans_solde	je voudrais partir sans être payé
+sans_solde	plus de solde, je peux prendre un congé non payé ?
+sans_solde	congé sans salaire possible ?
+sans_solde	absence non payée
+sans_solde	disponibilité sans salaire
+sans_solde	un mois de congé sans solde
+sans_solde	mon solde est vide, que faire pour partir
+annulation	je veux annuler mon congé
+annulation	comment supprimer ma demande
+annulation	changer la date de mon congé
+annulation	annuler une demande approuvée
+annulation	je me suis trompé dans les dates de ma demande, je fais comment
+annulation	modifier ma demande
+annulation	je ne pars plus en vacances
+annulation	décaler mon congé d'une semaine
+delais	je dois demander combien de temps avant
+delais	délai minimum pour un congé
+delais	c'est trop tard pour demander pour lundi ?
+delais	combien de temps pour avoir une réponse
+delais	délai de validation d'une demande
+delais	préavis congé annuel
+delais	faut-il prévenir à l'avance
+delais	en combien de jours ma demande est traitée
+contact_rh	comment contacter les RH
+contact_rh	numéro de téléphone RH
+contact_rh	je voudrais parler aux ressources humaines
+contact_rh	où est le service du personnel
+contact_rh	mail des RH
+contact_rh	joindre les ressources humaines
+contact_rh	contact du service RH
+contact_rh	qui appeler pour mes congés
+jours_feries	c'est quand le prochain jour férié
+jours_feries	les jours fériés de l'an prochain
+jours_feries	quand est l'aid el kebir
+jours_feries	liste des jours fériés
+jours_feries	le 1er mai on travaille ou pas ?
+jours_feries	dates des fêtes religieuses
+jours_feries	aid al fitr 2027
+jours_feries	fête du trône c'est quel jour
+calcul_jours	combien de jours si je pars du 5 au 9 janvier
+calcul_jours	tu peux calculer combien de jours du 15/02 au 19/02 ?
+calcul_jours	du 1er au 10 mars ça fait combien de jours ouvrés
+calcul_jours	combien de jours seront décomptés pour du 28/07 au 01/08
+calcul_jours	nombre de jours entre le 2 et le 13 février
+calcul_jours	si je prends le 11/01 c'est combien
+calcul_jours	combien de jours ouvrés du 20 au 24 avril
+calcul_jours	combien de jours pour une semaine du 12 au 16 juillet
+hors_sujet	quel temps il fait à Agadir
+hors_sujet	tu peux me raconter une histoire
+hors_sujet	qui est le président de la fifa
+hors_sujet	ma facture d'eau a doublé
+hors_sujet	il y a une fuite sur ma rue
+hors_sujet	donne moi une recette de couscous
+hors_sujet	c'est quoi le meilleur téléphone
+hors_sujet	combien coûte un abonnement eau

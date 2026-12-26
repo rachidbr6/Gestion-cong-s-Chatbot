@@ -1,0 +1,20 @@
+# Dépendances de développement (composer install)
+/vendor/
+
+# Base SQLite de démonstration et fichiers générés
+/var/*
+!/var/.gitkeep
+!/var/.htaccess
+
+# Configuration locale (identifiants MySQL, etc.)
+/config/app.local.php
+.env
+.env.*
+
+# Outils
+.phpunit.cache/
+.phpunit.result.cache
+/coverage/
+.idea/
+.vscode/
+*.log
